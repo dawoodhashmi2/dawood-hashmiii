@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Students Array</title>
+</head>
+
+<body>
+    <script>
+        let names = ["dawood", "rafay", "muneeb", "hasnain", "hammeed"];
+
+        document.write("Array: " + names + "<br>");
+        document.write("3rd student: " + names[2] + "<br>");
+        names.push("haroon");
+        document.write("After adding at end: " + names + "<br>");
+        names.pop();
+        document.write("After removing last: " + names + "<br>");
+        names.unshift("haroon");
+        document.write("After adding at beginning: " + names + "<br>");
+        names.shift();
+        document.write("After removing first: " + names + "<br>");
+        document.write("Total students: " + names.length + "<br>");
+        document.write("Index of 'muneeb': " + names.indexOf("muneeb") + "<br>");
+        document.write("Sara exists? " + names.includes("Sara") + "<br>");
+        let firstTwo = names.slice(0, 2);
+        document.write("First 2 students: " + firstTwo + "<br>");
+        names.splice(1, 1);
+        document.write("After removing 2nd student: " + names + "<br>");
+    </script>
+</body>
+
+</html>
